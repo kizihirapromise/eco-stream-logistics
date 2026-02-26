@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="bgTitle bgDesc">
+  <title id="bgTitle">Eco background pattern</title>
+  <desc id="bgDesc">Subtle green flowing shapes evoking leaves and streams for page background</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" x2="1">
+      <stop offset="0" stop-color="#f6fff7" />
+      <stop offset="1" stop-color="#eaf9ee" />
+    </linearGradient>
+    <linearGradient id="flow" x1="0" x2="1">
+      <stop offset="0" stop-color="#dff6ea" />
+      <stop offset="1" stop-color="#c6f0d6" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bgGrad)" />
+  <g opacity="0.65">
+    <path d="M0 200 C200 100 400 300 600 220 C800 140 1000 260 1200 160 L1200 0 L0 0 Z" fill="url(#flow)"/>
+    <path d="M0 520 C180 420 360 620 600 540 C840 460 1000 640 1200 560 L1200 800 L0 800 Z" fill="#e6f9e9"/>
+  </g>
+</svg>
